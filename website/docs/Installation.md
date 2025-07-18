@@ -28,15 +28,15 @@ Now, you're ready to install AutoGen in the virtual environment you've just crea
 AutoGen requires **Python version >= 3.8**. It can be installed from pip:
 
 ```bash
-pip install pyautogen
+pip install ag2
 ```
 
-`pyautogen<0.2` requires `openai<1`. Starting from pyautogen v0.2, `openai>=1` is required.
+`ag2<0.2` requires `openai<1`. Starting from ag2 v0.2, `openai>=1` is required.
 
 <!--
 or conda:
 ```
-conda install pyautogen -c conda-forge
+conda install ag2 -c conda-forge
 ``` -->
 
 ### Optional Dependencies
@@ -53,7 +53,7 @@ pip install docker
 
 AutoGen offers a cost-effective hyperparameter optimization technique [EcoOptiGen](https://arxiv.org/abs/2303.04673) for tuning Large Language Models. Please install with the [blendsearch] option to use it.
 ```bash
-pip install "pyautogen[blendsearch]"
+pip install "ag2[blendsearch]"
 ```
 
 Example notebooks:
@@ -64,7 +64,7 @@ Example notebooks:
 
 AutoGen supports retrieval-augmented generation tasks such as question answering and code generation with RAG agents. Please install with the [retrievechat] option to use it.
 ```bash
-pip install "pyautogen[retrievechat]"
+pip install "ag2[retrievechat]"
 ```
 
 Example notebooks:
@@ -75,7 +75,7 @@ Example notebooks:
 
 AutoGen offers an experimental agent for math problem solving. Please install with the [mathchat] option to use it.
 ```bash
-pip install "pyautogen[mathchat]"
+pip install "ag2[mathchat]"
 ```
 
 Example notebooks:
